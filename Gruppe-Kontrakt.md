@@ -13,7 +13,7 @@
 ### Programmerings Principper
 * K.I.S.S
 * S.O.L.I.D [[Læs mere her]](https://dzone.com/articles/the-solid-principles-in-real-life)
-* Agile software development
+* Agile unified process
 ### Extra-curricular kode
 * Ingen Extra-curricular kode, hvis ikke **_ALLE_** forstår det (altså kan forklare det basisk og bruge det)
 ## Github
@@ -21,14 +21,14 @@
 * Alt arbejde udføres i branches - **_INGEN_** arbejder direkte i Main
 ## Møder
 ### Mødepligt
-* Generelt mødepligt om tirsdagen kl. 9
-* uge 42 er der ferie
+* Generelt mødepligt om tirsdagen kl. 8
 * Acceptable undskylder går - dog forpligter man sig til at læse referat.
 * Dårlige undskyldninger = kage eller øl
+* Ghoster man er det pizza
 ### MødeFrekvens
-* Tirsdag 9 - 15 - som udgangspunkt  
+* Tirsdag 8 - 15 - som udgangspunkt
 ### Formalia
-* Referent besluttes på mødet - Benjamin som fallback
+* Referent besluttes på mødet - Patrick som fallback
 ## Logbog
 * Outlines
 * Både derhjemme og til møder
