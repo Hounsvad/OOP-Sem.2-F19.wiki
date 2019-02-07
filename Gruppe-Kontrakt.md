@@ -27,6 +27,7 @@
 * Ghoster man er det pizza
 ### MødeFrekvens
 * Tirsdag 8 - 15 - som udgangspunkt
+* Eventuelt E-Møde
 ### Formalia
 * Referent besluttes på mødet - Patrick som fallback
 ## Logbog
@@ -35,15 +36,16 @@
 * Ingen skriver i GitHub - Det gøres fælles til møderne
 ## Rapportskrivning
 * Skrives både samlet og individuelt
+* Skrives i FoLaTex
 * Ny tekst gennemgås samlet til møder
 ## Målsætninger og forventninger
 * En god karakter
 * Et fornuftigt projekt der opfylder de givne krav
 * Vi har en forventning om at lære en masse om programmering, gruppearbejde, rapportskrivning, processor osv. gennem projektarbejdet 
 ## Tidsplan
-* https://docs.google.com/document/d/1FRwwxA-JlME6n7m7RA_yQKpeaWYon8SYpxzNubpvLzM/edit
+* 
 ## Konflikt løsning
 * Skulle en konflikt opstå løses denne fælles i gruppen
 ## Evaluering
 * Vi evaluerer løbende samlet i gruppen
-* Samlet evaluering ved afslutning af spillet og rapporten
+* Samlet evaluering ved afslutning af Systemet og rapporten
