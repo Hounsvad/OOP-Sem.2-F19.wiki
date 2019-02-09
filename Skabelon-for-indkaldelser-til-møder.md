@@ -9,10 +9,10 @@
 *
 
 ## Tidspunkt
-Dato: 
-Tidspunk: 
-Lokale: 
-Bygning: 
+* Dato: 
+* Tidspunk: 
+* Lokale: 
+* Bygning: 
 
 # Vejleder møde
 ## Formål
