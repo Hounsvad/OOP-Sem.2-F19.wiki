@@ -27,7 +27,7 @@
 * Ghoster man er det pizza
 ### MødeFrekvens
 * Tirsdag 8 - 15 - som udgangspunkt
-* Eventuelt E-Møde
+* Eventuelt E-Møde over Microsoft Teams
 ### Formalia
 * Referent besluttes på mødet - Patrick som fallback
 ## Logbog
