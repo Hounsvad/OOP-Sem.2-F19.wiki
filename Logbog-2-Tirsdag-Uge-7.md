@@ -46,3 +46,5 @@ _Henrik Lykkegaard Larsen_ (HLLA@MMMI.sdu.dk)
   * Lone fortæller om agilt UP næste gang
 
 **Til næste gang skal vi:**
+* Holde møde på fredag
+* Færdiggøre projektforslag
