@@ -1,4 +1,4 @@
-**Torsdag - Projektarbejde**
+**Tirsdag - Projektarbejde**
 
 **Sted:** SDU projektrum Ø22-604-1 Gr. C 
 
