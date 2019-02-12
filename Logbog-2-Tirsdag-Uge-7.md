@@ -12,6 +12,9 @@
 
 **Tilstede:** Frederik, Jacob, Patrick, Sara og Nadin 
 
-**Referat:**  
+**Referat:** 
+* Diskuteret om vi skal bruge Word eller LaTex
+* Alle har taget Belbins Teamrolle test
+* Lang Pause
 
 **Til næste gang skal vi:**
