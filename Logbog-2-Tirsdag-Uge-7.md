@@ -17,5 +17,9 @@
 * Alle har taget Belbins teamrolle test
 * **Lang pause**
 * Udarbejde projektforslaget
+* Projektformulering
+  * Er det muligt at udvikle et system, så de forskellige bosteder kan tilgå samme datasystem med forskellige adgange?
+  * Desuden skal systemet kunne håndtere forskellige ansattes rettigheder til at tilgå data.
+     *(Skal borgere (patienter) kunne se deres data derinde?)
 
 **Til næste gang skal vi:**
