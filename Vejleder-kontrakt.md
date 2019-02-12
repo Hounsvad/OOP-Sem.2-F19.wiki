@@ -15,14 +15,14 @@
 
 # Mødetidspunkt
 * Vi mødes tirsdage
-* Vejledermøde fra 14:00 - 14:45
+* Vejledermøde fra 8:00 - 8:45
 * Det forventes at alle møder til tiden
 * Alt fravær skal meldes rettidigt og med god årsag
 
 # Deadlines
 * Renskrevet referat er uploadet senest dagen efter mødet
-* Dagsorden for vejleder møde skal udsendes dagen før såfremt det er muligt
+* Dagsorden for vejleder møde skal udsendes senest Mandag før 10:00
 * Alle medlemmer skal komme forberedt til møderne
 
 # Hvad forventer vejlederen af os
-
+* Deltager i undervisningen og følger med i materialet
