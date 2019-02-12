@@ -43,4 +43,5 @@ _Henrik Lykkegaard Larsen_ (HLLA@MMMI.sdu.dk)
     * Sekvensdiagrammer, arkitektur diagrammer
   * Use Cases både i rapporten + bilag
   * Lone fortæller om agilt UP næste gang
+
 **Til næste gang skal vi:**
