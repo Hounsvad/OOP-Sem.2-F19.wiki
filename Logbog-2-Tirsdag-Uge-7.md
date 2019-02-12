@@ -14,8 +14,8 @@
 
 **Referat:** 
 * Diskuteret om vi skal bruge Word eller LaTex
-* Alle har taget Belbins Teamrolle test
-* **Lang Pause**
-* Udarbejde Projektforslaget
+* Alle har taget Belbins teamrolle test
+* **Lang pause**
+* Udarbejde projektforslaget
 
 **Til næste gang skal vi:**
