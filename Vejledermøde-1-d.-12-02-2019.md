@@ -12,6 +12,7 @@
 
 ### Specifikke punkter
  * Skal borgere (patienter) kunne se deres data derinde?
+Ikke behandlingsplan fx, men nogle ting skal de kunne se.
 
 ### Til næste gang
 
