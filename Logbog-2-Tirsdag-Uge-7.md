@@ -8,6 +8,8 @@
 
 **Dagsorden:** 
 
+**evt:** Spørgsmål angående dato aflevering af kode og rapport. 
+
 **Tilstede:** Frederik, Jacob, Patrick, Sara og Nadin 
 
 **Referat:**  
