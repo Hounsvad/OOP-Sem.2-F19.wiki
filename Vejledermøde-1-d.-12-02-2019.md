@@ -1,4 +1,4 @@
-### Forberedelse ++
+### Forberedelse
 * Valg af mødeleder og referent
 * Wiki på TV-skærmen
 
