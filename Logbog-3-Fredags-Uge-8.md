@@ -17,7 +17,11 @@
 
 
 
-## Tilstede: Frederik, Jacob, Sara og Nadin 
+## Tilstede: 
+* Frederik
+* Jacob
+* Sara 
+* Nadin 
 
 ## Referat:
 * **Brainstorm:** Brainstorm om problemer vi kan løse
