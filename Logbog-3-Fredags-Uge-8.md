@@ -29,3 +29,6 @@
 * **Projekt forslag:**
 * **Spisepause:**
 * **Gennemlæsning:**
+
+## Forberedelse til næste møde
+* Kom software navn til vores software løsning
