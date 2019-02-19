@@ -7,6 +7,7 @@
 **Forberedelse:** Find navne til projektet, projektforslag
 
 **Dagsorden:** 
+* Vejledermøde
 * Projektforslag
 * Belbin
 
@@ -15,6 +16,8 @@
 **Referat:** 
 * Vejledermøde
 * Rette på projektforslaget
+* Rette milepælsplan
+* Snakke om vores Belbinsroller
 
 **Vejledermøde:** 
 
