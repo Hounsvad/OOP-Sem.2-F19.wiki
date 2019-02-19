@@ -7,13 +7,15 @@
 **Forberedelse:** Find navne til projektet, projektforslag
 
 **Dagsorden:** 
+* Projektforslag
 
 **evt:**  
 
 **Tilstede:** Alle
 
 **Referat:** 
-Vejledermøde
+* Vejledermøde
+* Rette på projektforslaget
 
 **Vejledermøde:** 
 
