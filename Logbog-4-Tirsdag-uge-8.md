@@ -8,6 +8,7 @@
 
 **Dagsorden:** 
 * Projektforslag
+* Belbin
 
 **Tilstede:** Alle
 
