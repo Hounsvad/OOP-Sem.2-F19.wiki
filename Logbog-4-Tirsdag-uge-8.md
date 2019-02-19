@@ -9,8 +9,6 @@
 **Dagsorden:** 
 * Projektforslag
 
-**evt:**  
-
 **Tilstede:** Alle
 
 **Referat:** 
