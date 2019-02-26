@@ -15,5 +15,6 @@
 **Referat:** 
 * Oprettet LaTex server
 * Oprettet Inceptionsdokumentet
+* Besluttet for at bruge Word alligevel
 
 **Til næste gang skal vi:**
