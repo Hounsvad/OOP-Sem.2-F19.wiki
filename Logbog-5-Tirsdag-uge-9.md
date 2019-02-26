@@ -13,7 +13,7 @@
 **Tilstede:** Alle
 
 **Referat:** 
-* 
+* Oprettet LaTex server
 * 
 
 **Til næste gang skal vi:**
