@@ -16,5 +16,6 @@
 * Oprettet LaTex server
 * Oprettet Inceptionsdokumentet
 * Besluttet for at bruge Word alligevel
+* Pause
 
 **Til næste gang skal vi:**
