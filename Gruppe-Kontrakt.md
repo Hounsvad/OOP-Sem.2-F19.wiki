@@ -36,7 +36,7 @@
 * Ingen skriver i GitHub - Det gøres fælles til møderne
 ## Rapportskrivning
 * Skrives både samlet og individuelt
-* Skrives i FoLaTex
+* Skrives i Word
 * Ny tekst gennemgås samlet til møder
 ## Målsætninger og forventninger
 * En god karakter
