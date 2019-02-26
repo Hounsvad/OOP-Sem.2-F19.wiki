@@ -14,6 +14,6 @@
 
 **Referat:** 
 * Oprettet LaTex server
-* 
+* oprettet Inceptionsdokumentet
 
 **Til næste gang skal vi:**
