@@ -17,5 +17,6 @@
 * Oprettet Inceptionsdokumentet
 * Besluttet for at bruge Word alligevel
 * Pause
+* Finde problemformuleringer
 
 **Til næste gang skal vi:**
