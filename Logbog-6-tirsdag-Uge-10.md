@@ -2,7 +2,7 @@
 
 **Sted:** Ø22-604-1
 
-**Tidspunkt:** 08:00 - 12:00
+**Tidspunkt:** 08:00 - 14:00
 
 **Forberedelse:** Skriv hver sin del af Inceptionsdokumentet
 
@@ -10,7 +10,8 @@
 * Se på inceptionsdokumentet
 * Samle spørgsmål til EG Team Online
 ![imgur](https://i.imgur.com/znUYKqT.jpg)
-* Pizza
+* Brugsmønstermodel
+* Virksomhedsbesøg
 
 **Tilstede:** Alle
 
@@ -18,7 +19,7 @@
 * Går igennem det der blev skrevet i inceptionsdokumentet
 * Find spørgsmål til virksomhedbesøgen
 * Pause
-* 
+* Brugsmønstermodel
 
 **Til næste gang skal vi:**
 * 
