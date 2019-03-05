@@ -15,6 +15,9 @@
 
 **Referat:** 
 * Går igennem det der blev skrevet i inceptionsdokumentet
+* Find spørgsmål til virksomhedbesøgen
+* Pause
+* 
 
 **Til næste gang skal vi:**
 * 
