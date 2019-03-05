@@ -26,12 +26,16 @@
 * Beboere (pårørende)
   * Har adgang til en lille del af systemet.
   * Systemet er hovedsagligt medarbejder rettet
+  * Beboerne kan kun se det behandlerne vælger at dele med dem
+  * Logger ind med NemId
 
 * Roller
   * Læger, Socialpædagoger, Administratorer
 
 * Admin
   * Opretter beboer og behandler
+  * Dokumentation til hvem der har admin adgang
+  * Selv vælge hvor meget superbrugeren fra bostedet kan tilgå
 
 * Data / brugeroplysninger
   * Både for beboer og medarbejder
@@ -52,7 +56,7 @@
   * Login af ?AD?
   * Two factor authentication
   * RFID / NFC
-  * Login er optionalt
+  * Login er optionalt for os
 
 * At komme ind i systemet
   * Automatisk efter udredning
@@ -78,5 +82,15 @@
 
 * Backups
   * Dagligt af hele databasen
+
+* 
 *
 *
+
+## OL
+* Udbuds orienteret
+* Private botilbud
+* EG Teams Styrker
+  * Deres faglighed (Samarbejde med pædagoger)
+* To andere konkurenter
+* Hosting Adobe connect (leverandør)
