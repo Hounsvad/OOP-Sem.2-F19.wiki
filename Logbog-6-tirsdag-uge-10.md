@@ -4,17 +4,17 @@
 
 **Tidspunkt:** 08:00 - 12:00
 
-**Forberedelse:** Skriv sin del af Inceptionsdokumentet
+**Forberedelse:** Skriv hver sin del af Inceptionsdokumentet
 
 **Dagsorden:** 
 * Se på inceptionsdokumentet
-* 
-
+* Samle spørgsmål til EG Team Online
+* WaoW
 
 **Tilstede:** Alle
 
 **Referat:** 
-* 
+* Går igennem det der blev skrevet i inceptionsdokumentet
 
 **Til næste gang skal vi:**
 * 
