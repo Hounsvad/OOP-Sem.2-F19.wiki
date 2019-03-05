@@ -9,7 +9,6 @@
 **Dagsorden:** 
 * Se på inceptionsdokumentet
 * Samle spørgsmål til EG Team Online
-* WaoW!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ![imgur](https://i.imgur.com/znUYKqT.jpg)
 * Pizza
 
