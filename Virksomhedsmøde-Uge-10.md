@@ -16,6 +16,7 @@
   * Kan have rettighed til at se behandlingsforløb etc.
   * Sagsbehandler udarbejder handleplan - bostedet beslutter hvordan det passer
   * Sender informationer om beboeren til bostedet
+  * Et antal beboere (ikke vigtigt for systemet)
 
 * Logging
   * Hvem har haft adgang til hvad og hvornår?
@@ -23,14 +24,15 @@
 * Afdelinger
   * Seperate bosteder (Handicap et, misbrug et andet)
 
-* Beboere (pårørende)
+* Beboere (værge/pårørende)
   * Har adgang til en lille del af systemet.
   * Systemet er hovedsagligt medarbejder rettet
   * Beboerne kan kun se det behandlerne vælger at dele med dem
+    * Men kan bede om akteindsigt
   * Logger ind med NemId
 
 * Roller
-  * Læger, Socialpædagoger, Administratorer
+  * Læger, Socialpædagoger, Administratorer, Medicinansvarlige
 
 * Admin
   * Opretter beboer og behandler
@@ -57,6 +59,9 @@
   * Two factor authentication
   * RFID / NFC
   * Login er optionalt for os
+
+* Sikkerhed
+  * Kryptering hvor serveren er med TLS
 
 * At komme ind i systemet
   * Automatisk efter udredning
@@ -93,4 +98,6 @@
 * EG Teams Styrker
   * Deres faglighed (Samarbejde med pædagoger)
 * To andere konkurenter
+  * KMD
+  * Systematic
 * Hosting Adobe connect (leverandør)
