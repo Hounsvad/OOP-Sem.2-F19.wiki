@@ -16,7 +16,7 @@ _Henrik Lykkegaard Larsen_ (HLLA@MMMI.sdu.dk)
 * Indkaldelse før Mandag kl.10, helst fredag
   * Godkendt
 
-***Spørgsmål****
+***Spørgsmål***
 * Aflevering af Kode og Rapport d. 28.05
 
 ***Evt***
