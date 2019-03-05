@@ -1,4 +1,4 @@
-![Imgur](https://imgur.com/zFQTZYZ)
+![Imgur](https://i.imgur.com/zFQTZYZ.png)
 
 Welcome to the OOP-Sem.2-F19 wiki!
 
