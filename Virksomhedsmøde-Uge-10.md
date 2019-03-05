@@ -20,6 +20,7 @@
 
 * Logging
   * Hvem har haft adgang til hvad og hvornår?
+  * Optionalt da der er standard løsninger ved EG Team Online
 
 * Afdelinger
   * Seperate bosteder (Handicap et, misbrug et andet)
@@ -38,6 +39,7 @@
   * Opretter beboer og behandler
   * Dokumentation til hvem der har admin adgang
   * Selv vælge hvor meget superbrugeren fra bostedet kan tilgå
+  * Skal oprettes
 
 * Data / brugeroplysninger
   * Både for beboer og medarbejder
@@ -74,10 +76,19 @@
 * Kalender
   * Fælles kalender for hele afdelinger
   * Individuelle kalender for beboere
-  * Medarbejderne kan se hvilke events en beboer skal til 
+  * Medarbejderne kan se hvilke events en beboer skal til
+  * Dagsrutiner
+  * Kun tænkt til beboer
+  * Piktogrammer for beboernes skyld (Hvis de ikke kan læse fx.)
+  * Piktogrammer skal ikke være predefineret for hver enkelte case
+  * Piktogrammer & Datasikkerhed
+    * De er fysisk opdelt så ingen brug for overvejelser
+  * Piktogrammer er hovedsagligt til den daglige rutine
 
 * Brugervenlighed
   * Designsprints (google)
+  * Sprints sammen med kunderne
+    * Finde en løsning der passer til alle
   * Store krav til EG Team Online
   * Solgt til IT-noobs så brugervenligheden er vigtigt
 
@@ -88,11 +99,14 @@
 * Backups
   * Dagligt af hele databasen
 
-* 
+* Bosteder i samme kommuner kan administreres sammen
 *
 *
+## Etc.
+* Arkitektur - ?Spring? Security
 
 ## OL
+* En del ressourcer på bugfixing
 * Udbuds orienteret
 * Private botilbud
 * EG Teams Styrker
@@ -101,3 +115,23 @@
   * KMD
   * Systematic
 * Hosting Adobe connect (leverandør)
+* Kerneprincip - den faglige partner til at løse problemer
+* Største udfordring: 20 år gammel system - fra moduler til et samlet system - dataafgrænsning - organisation
+* Meget ansvarlighed nede i hierakiet
+  * Ansætte folk der er klogere end dem selv
+* Indflydelse af danmarks datasikkerheds strategi
+* Salg til private botilbuder
+* Salgsafdeling fanger kunder 
+* Hvor meget magt har kunder for EG Team Online
+  * Meget politisk bestemt
+  * Kunden har selvfølgelig også meget
+  * Brugerne af systemet har ikke særlig meget magt
+* Loyale kunder
+* Opdatering af gamle systemer efter lovændringer
+* Være up to date med hvad der er brug for
+* Dyrt at skifte til et system af en konkurrent
+* Svært at komme ind i markeden
+  * Der bruges referencer
+
+## Bog anbefalinger
+* Clean Goat? Code? et eller andet med clean
