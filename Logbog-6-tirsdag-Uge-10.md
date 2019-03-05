@@ -10,6 +10,7 @@
 * Se på inceptionsdokumentet
 * Samle spørgsmål til EG Team Online
 * WaoW!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+![imgur](https://imgur.com/gallery/I4FN6)
 * Pizza
 
 **Tilstede:** Alle
