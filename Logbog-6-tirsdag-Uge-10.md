@@ -13,7 +13,7 @@
 * Brugsmønstermodel
 * Virksomhedsbesøg
 
-**Tilstede:** Alle
+**Tilstede:** Alle 
 
 **Referat:** 
 * Går igennem det der blev skrevet i inceptionsdokumentet
