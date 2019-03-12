@@ -17,4 +17,5 @@
 * Domænemodel
 
 **Til næste gang skal vi:**
-* 
+* Lave de uddelegerede opgaver
+* Forberedning til postersession 
