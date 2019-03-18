@@ -21,6 +21,7 @@
 * Alt arbejde udføres i branches - **_INGEN_** arbejder direkte i Main
 ## Møder
 ### Mødepligt
+* Mødepligt indenfor det akademiske kvarter med mindre andet er noteret.
 * Generelt mødepligt om tirsdagen kl. 8
 * Acceptable undskylder går - dog forpligter man sig til at læse referat.
 * Dårlige undskyldninger = kage eller øl
