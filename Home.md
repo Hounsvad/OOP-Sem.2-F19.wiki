@@ -10,4 +10,3 @@
 
 ### Vi samler vores fantastiske ideer her:
 * [[Idea-world]]
-* Waow
