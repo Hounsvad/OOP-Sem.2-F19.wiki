@@ -19,3 +19,4 @@
 * Rette på Inceptionsdokumentet
 
 **Til næste gang skal vi:**
+* Færdiggøre inceptionsdokumentet
