@@ -2,6 +2,7 @@
 ## Arbejdsform
 * Gruppearbejde på SDU
 * Hjemmearbejde i form af kodning og læsemateriale
+* Arbejde er ud fra foruddelte opgave på vores planning board
 ## Kodning
 ### Kommentering
 * Alt er engelsk!
