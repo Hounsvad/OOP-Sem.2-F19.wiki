@@ -2,7 +2,7 @@
 
 **Sted:** U147
 
-**Tidspunkt:** 9:00 - 14:00
+**Tidspunkt:** 9:00 - 15:00
 
 **Dagsorden:**
 * Fælles opstart af elaborationsfasen med vejledermødet
@@ -15,8 +15,10 @@
 * Evaluering af Inceptionsfasen
 * Diskutere om vores metoder til elaborationsfasen (Scrum, Kanban, Toggl)
 * Opstarte elaborationsfasen:
-  * Diskutere Arkitektur 
-  * 
+  * Diskutere Arkitektur
+  * Frokostpause
+  * Besluttet for at bruge krypteringen i 2. iteration for at skabe forbedring
+
 **Evaluering:**
 * Dårligt:
   * Fordeling af opgaverne
