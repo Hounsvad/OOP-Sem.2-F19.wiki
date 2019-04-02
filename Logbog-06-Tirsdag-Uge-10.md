@@ -9,7 +9,7 @@
 **Dagsorden:** 
 * Se på inceptionsdokumentet
 * Samle spørgsmål til EG Team Online
-![imgur](https://i.imgur.com/znUYKqT.jpg)
+![imgur](https://i.imgur.com/aLAzSuK.jpg)
 * Brugsmønstermodel
 * Virksomhedsbesøg
 
