@@ -12,7 +12,8 @@
 **Tilstede:** Alle
 
 **Referat:** 
-*  
+* UML diagram om arkitekturen
+* 
 
 **Virksomhedsmøde:**
 *
