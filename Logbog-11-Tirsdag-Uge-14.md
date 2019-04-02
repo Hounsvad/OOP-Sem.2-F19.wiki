@@ -13,10 +13,7 @@
 
 **Referat:** 
 * UML diagram om arkitekturen
-* 
-
-**Virksomhedsmøde:**
-*
+* Detaljerede Brugsmønstre
 
 **Til næste gang skal vi:**
-* 
+* ingen ting
