@@ -6,9 +6,10 @@
 * [[Logbog 05 Tirsdag Uge 9]]
 * [[Logbog 06 Tirsdag Uge 10]]
 * [[Logbog 07 Tirsdag Uge 11]]
-* [[Logbog 08 Tirsdag Uge 11]]
-* [[Logbog 09 Tirsdag Uge 11]]
-* [[Logbog 10 Tirsdag Uge 11]]
+* [[Logbog 08 Mandag Uge 12]]
+* [[Logbog 09 Tirsdag Uge 12]]
+* [[Logbog 10 Tirsdag Uge 13]]
+* [[Logbog 11 Tirsdag Uge 14]]
 
 # Vejledermøder
 * [[Vejledermøde 1 Tirsdag Uge 7]]
