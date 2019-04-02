@@ -12,7 +12,7 @@
 ### Referat:
 * Virksomhedsstruktur:
   * 40 Medarbejder
-![imgur](https://i.imgur.com/KUgu3jT.jpg)
+![imgur](https://i.imgur.com/aLAzSuK.jpg)
   * Enkelte teams har hver sin teamleader
   * Ansvarsområder
   * Flad struktur
@@ -38,8 +38,7 @@
   * 3rd party 
 * Kernekompetance
   * Faglighed (pædagoger, etc.)
-* UX
-  * Kortest klik med musen
 * ETC.
   * Prøver at være flexibel og hurtigt med produktudviklingen
-  * 
+  * Kører daily Scrum
+  *
