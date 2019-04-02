@@ -31,6 +31,7 @@
   * Aftale med kommunen om køb af produkter
   * Dialog om prisen med kunden
   * Tager penge for arkivering
+  * Tilkøb af support
 * Udgifter
   * Uddannelse
   * Hosting
@@ -41,4 +42,4 @@
 * ETC.
   * Prøver at være flexibel og hurtigt med produktudviklingen
   * Kører daily Scrum
-  *
+  * 
