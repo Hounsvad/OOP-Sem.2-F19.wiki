@@ -32,4 +32,4 @@
   * Vi klarede det godt for vores 
 
 **Til næste gang skal vi:**
-* 
+* Ingen ting
