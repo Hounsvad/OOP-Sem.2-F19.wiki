@@ -13,6 +13,9 @@
 **Referat:** 
 * Opstart på kodning
 * Par-programmering
+  * Domain & Persistance
+  * Communication
+  * Presentation
 
 **Til næste gang skal vi:**
 * gøre ting
