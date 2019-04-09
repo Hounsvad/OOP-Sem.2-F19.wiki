@@ -13,7 +13,7 @@
 **Referat:** 
 * Opstart på kodning
 * Har ændret vores Color-Scheme
-![imgur](https://i.imgur.com/IEmN5.jpg)
+![imgur](https://i.imgur.com/lEmN5.jpg)
 * Par-programmering
   * Domain & Persistance
   * Communication
