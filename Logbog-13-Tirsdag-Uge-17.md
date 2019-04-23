@@ -7,11 +7,14 @@
 **Dagsorden:**
 * Midtvejsseminar
 * Code Review
+* Opstart på 2. iteration
 
 **Tilstede:** Alle (Sara er ikke længere del af gruppen)
 
 **Referat:** 
-* 
+* Midtvejsseminar
+* Code review
+* Is Spisning
 
 **Midtvejsseminar:**
 * Feedback:
