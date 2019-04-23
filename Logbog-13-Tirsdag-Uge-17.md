@@ -15,6 +15,7 @@
 * Midtvejsseminar
 * Code review
 * Is Spisning
+* Coding
 
 **Midtvejsseminar:**
 * Feedback:
