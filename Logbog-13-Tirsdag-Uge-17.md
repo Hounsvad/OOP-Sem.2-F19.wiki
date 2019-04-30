@@ -23,4 +23,4 @@
   * Er der password regler?
 
 **Til næste gang skal vi:**
-* 
+* Arbejde på rapporten før afleveringen på fredag
