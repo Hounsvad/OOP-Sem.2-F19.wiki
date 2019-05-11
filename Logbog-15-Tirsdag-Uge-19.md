@@ -13,14 +13,12 @@
 **Tilstede:** Alle undtagen Patrick pga. Lægebesøg
 
 **Vejledermøde**
-* 
-*
+* Evaluering på inceptions dokument
+* Evaluering på iteration 1 aflevering
 
 **Referat:**
-* 
-* 
-* 
-* 
+* Planlægning af arbejdesbyrder
+* opdatering af toggl
 
 
 **Til næste gang skal vi:**
