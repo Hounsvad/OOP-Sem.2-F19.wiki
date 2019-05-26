@@ -13,6 +13,7 @@
 * [[Logbog 12 Tirsdag Uge 15]]
 * [[Logbog 13 Tirsdag Uge 17]]
 * [[Logbog 14 Tirsdag Uge 18]]
+* [[Logbog 15 Tirsdag Uge 19]]
 
 # Vejledermøder
 * [[Vejledermøde 1 Tirsdag Uge 7]]
